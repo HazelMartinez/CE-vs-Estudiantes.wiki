@@ -9,8 +9,11 @@ genéticos, pathfinding y backtracking.
 
 ➔ Implementar algoritmos genéticos, pathfinding y backtracking en el lenguaje de programación
 C++.
+
 ➔ Diseñar la solución de un problema mediante OOP aplicada a C++.
+
 ➔ Implementar un diseño OOP en el lenguaje de programación C++.
+
 ➔ Implementar patrones de diseño en el lenguaje de programación C++.
 
 
@@ -56,15 +59,19 @@ Los cursos deben ser representados, visualmente, mediante torres. Hay 3 tipos de
 ➔ Arqueros: baja cantidad de créditos, baja cantidad de horas reales que debe dedicar el estudiante,
 bajo nivel de exigencia, evaluaciones sencillas, tiempo de recarga de evaluación bajo. Evalúa a una
 celda de distancia.
+
 ➔ Magos: baja cantidad de créditos, alta cantidad de horas reales que debe dedicar el estudiante,
 nivel de exigencia intermedio, evaluaciones de nivel intermedio, tiempo de recarga de evaluación
 bajo. Evalúa a dos celdas de distancia.
+
 ➔ Artilleros: alta cantidad de créditos, alta cantidad de horas reales que debe dedicar el estudiante,
 alto nivel de exigencia, evaluaciones de nivel intermedio, tiempo de recarga de evaluación
 intermedio. Evalúa a dos celdas de distancia.
+
 ➔ Lanza fuego: alta cantidad de créditos, alta cantidad de horas reales que debe dedicar el
 estudiante, alto nivel de exigencia, evaluaciones de nivel alto, tiempo de recarga de evaluación
 alto. Evalúa a tres celdas de distancia.
+
 El jugador puede ir colocando los cursos en cada lugar disponible. Al seleccionar un lugar disponible,
 puede escoger el tipo de curso que desea crear. Cada curso tiene un costo en criterios. De igual forma
 puede destruir cursos (recuperando el 50% de su valor) dejando el lugar disponible para un nuevo curso. 
