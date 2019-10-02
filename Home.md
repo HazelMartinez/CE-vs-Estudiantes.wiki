@@ -81,20 +81,32 @@ puede destruir cursos (recuperando el 50% de su valor) dejando el lugar disponib
 
 Los estudiantes aparecen por oleadas. Cada oleada es una generación que evoluciona. Los diferentes tipos
 de estudiantes se representan, visualmente, como:
+
 ➔ Ogros: son los estudiantes más comunes. Son resistentes a los arqueros y débiles contra los
 magos, artilleros y lanza fuego. Son lentos.
+
 ➔ Elfos Oscuros: son resistentes a los arqueros y magos pero débiles a los artilleros y lanza fuego.
 Tienen una velocidad intermedia.
+
 ➔ Harpías: solo pueden ser atacados por artilleros y lanza fuego. Tienen una velocidad intermedia
+
 ➔ Mercenarios: Son resistentes a los arqueros, magos y artilleros pero débiles a los lanza fuego. Son
 muy rápidos.
+
 Cada estudiante tiene atributos como:
+
 ➔ Vida
+
 ➔ Velocidad
+
 ➔ Resistencia a los arqueros
+
 ➔ Resistencia a los magos
+
 ➔ Resistencia a los artilleros
+
 ➔ Resistencia a los lanza fuego
+
 
 Cada generación selecciona los estudiantes con mejores condiciones y los hace atravesar la zona de
 validación. Se debe utilizar un algoritmo genético con el objetivo que cada generación brinde estudiantes
