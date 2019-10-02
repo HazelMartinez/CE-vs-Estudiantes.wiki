@@ -1,9 +1,7 @@
 ***
 # Breve descripción del problema
 ***
-
-
-
+EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el jugador coloca torres en lugares disponibles. Las torres son las representaciones de los cursos y hay cuatro tipo de torres. Los estudiantes son representados por ogros, elfos oscuros, harías, mercenarios. Cada estudiante tiene distintas características y aparecen por oleadas cada oleada evoluciona.  
 
 
 ***
