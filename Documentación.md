@@ -3,11 +3,12 @@
 ***
 
 
+
+
+
 ***
 # Planificación y administración del proyecto
 ***
-
-
 
 ## Lista de features e historias de usuario identificados de la especificación
 
@@ -25,6 +26,8 @@
 
 
 ## Asignación de tareas a cada miembro del equipo
+
+
 
 ***
 # Diseño
