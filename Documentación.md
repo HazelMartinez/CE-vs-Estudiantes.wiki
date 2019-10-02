@@ -1,0 +1,54 @@
+***
+# Breve descripción del problema
+***
+
+
+***
+# Planificación y administración del proyecto
+***
+
+
+
+## Lista de features e historias de usuario identificados de la especificación
+
+
+## Distribución de historias de usuario por criticalidad
+
+
+## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
+
+
+## Minimal system span
+
+
+## Descomposición de cada user story en tareas.
+
+
+## Asignación de tareas a cada miembro del equipo
+
+***
+# Diseño
+***
+
+## Modelo de dominio
+
+
+## Diagrama de clases
+
+
+
+***
+# Implementación
+***
+
+## Descripción de las estructuras datos desarrolladas. 
+
+
+## Descripción detallada de los algoritmos desarrollados. 
+
+## Problemas encontrados en forma de bugs de GitHub. 
+En esta sección se detalla cualquier problema que no se haya podido completar en el trabajo
+
+## Lecciones aprendidas
+de manera que se describan los retos que se enfrentaron en el proyecto y las recomendaciones en caso de tener que volver a enfrentar estos retos. 
+
