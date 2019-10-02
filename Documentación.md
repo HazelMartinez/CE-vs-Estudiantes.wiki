@@ -9,10 +9,14 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ***
 
 ## Lista de features e historias de usuario identificados de la especificación
-* Creación de la aplicacion Desktop
-* Realizar una matriz con zona de validación, que permita colocar las defensas.
-* 
-* Generación 
+* Creación de la aplicación Desktop
+* Realizar una matriz , que permita colocar las defensas. 
+* Verificar que el estudiante llegue a la zona de aprobación con el porcentaje aprobado. 
+* Generación de oleadas
+* Evolución de los estudiantes 
+* Aumenta el nivel 
+
+
 
 ## Distribución de historias de usuario por criticalidad
 
