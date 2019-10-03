@@ -17,8 +17,11 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como jugador quiero que se generen oleadas de estudiantes para que así se pueda tener enemigo-defensa.
 * Como jugador quiero que haya evolución de estudiantes,para enfrentar mejor a las torres. 
 * Como jugador quiero que aumente el nivel del juego para que se vuelva más interesante.
-* Como jugador quiero que al curso evaluar a los estudiantes me de creditos (soles)
+* Como jugador quiero que al curso evaluar a los estudiantes me de créditos (soles)
 * Como jugador quiero ver los ataques por medio de signos de preguntas. 
+* Como jugador quiero que los estudiantes lleguen a la zona de aprobación por la ruta más corta 
+* Como jugador quiero elegir entre las dos maneras de jugar. 
+* Como jugador quiero ver las estadísticas para estar informado del avance del juego. 
 
 ## Distribución de historias de usuario por criticalidad
 
@@ -32,14 +35,18 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ## Descomposición de cada user story en tareas.
 
 * Realizar la aplicación desktop.
-* Realizar una matriz que pertima colocar defensas.
+* Realizar una matriz que permita colocar defensas.
 * Verificar que el estudiante llegue a la zona de aprobación con el porcentaje aprobado.
 * Oleadas de estudiantes
 * Evolución de los estudiantes.
 * Aumento de nivel.
 * Validar que no se bloqueen todos los posibles caminos. 
-* Recibir creditos 
-* Realizar el algoritmo genetico 
+* Recibir créditos 
+* Realizar el algoritmo genético
+* Los estudiantes calculen con Pathfinding la ruta más corta. 
+* Elegir entre las dos formas de jugar
+* Visualización de estadisticas. 
+* Evolucionador universal. 
 
 ## Asignación de tareas a cada miembro del equipo
 
