@@ -22,6 +22,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como jugador quiero que los estudiantes lleguen a la zona de aprobación por la ruta más corta 
 * Como jugador quiero elegir entre las dos maneras de jugar. 
 * Como jugador quiero ver las estadísticas para estar informado del avance del juego. 
+* COmo jugador quiero ver en graficamente el juego
 
 ## Distribución de historias de usuario por criticalidad
 
@@ -47,6 +48,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Elegir entre las dos formas de jugar
 * Visualización de estadisticas. 
 * Evolucionador universal. 
+* Realización del GUI
 
 ## Asignación de tareas a cada miembro del equipo
 
