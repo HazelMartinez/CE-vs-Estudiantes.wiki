@@ -38,6 +38,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Evolución de los estudiantes.
 * Aumento de nivel.
 * Validar que no se bloqueen todos los posibles caminos. 
+* Recibir creditos 
 * Realizar el algoritmo genetico 
 
 ## Asignación de tareas a cada miembro del equipo
