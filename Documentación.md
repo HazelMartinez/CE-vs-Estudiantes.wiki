@@ -9,14 +9,16 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ***
 
 ## Lista de features e historias de usuario identificados de la especificación
-* Creación de la aplicación Desktop
-* Realizar una matriz , que permita colocar las defensas. 
-* Verificar que el estudiante llegue a la zona de aprobación con el porcentaje aprobado. 
-* Generación de oleadas
-* Evolución de los estudiantes 
-* Aumenta el nivel 
 
-
+* Como jugador quiero tener una aplicación desktop para pode utilizar el juego.
+* Como jugador quiero poder colocar defensas en la matriz. 
+* Como jugador quiero colocar las distintas defensas seleccionadas en la matriz. 
+* Como jugador quiero que al llegar un estudiante a la zona de aprobación gane el que lleve un 30% de los golpes.
+* Como jugador quiero que se generen oleadas de estudiantes para que así se pueda tener enemigo-defensa.
+* Como jugador quiero que haya evolución de estudiantes,para enfrentar mejor a las torres. 
+* Como jugador quiero que aumente el nivel del juego para que se vuelva más interesante.
+* Como jugador quiero que al curso evaluar a los estudiantes me de creditos (soles)
+* Como jugador quiero ver los ataques por medio de signos de preguntas. 
 
 ## Distribución de historias de usuario por criticalidad
 
@@ -29,6 +31,14 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 
 ## Descomposición de cada user story en tareas.
 
+* Realizar la aplicación desktop.
+* Realizar una matriz que pertima colocar defensas.
+* Verificar que el estudiante llegue a la zona de aprobación con el porcentaje aprobado.
+* Oleadas de estudiantes
+* Evolución de los estudiantes.
+* Aumento de nivel.
+* Validar que no se bloqueen todos los posibles caminos. 
+* Realizar el algoritmo genetico 
 
 ## Asignación de tareas a cada miembro del equipo
 
