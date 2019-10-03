@@ -24,7 +24,13 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como jugador quiero ver las estadísticas para estar informado del avance del juego. 
 * COmo jugador quiero ver en graficamente el juego
 
-## Distribución de historias de usuario por criticalidad
+## Distribución de historias de usuario por criticalidad.
+
+**Abigail**
+
+
+
+**Hazel**
 
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
