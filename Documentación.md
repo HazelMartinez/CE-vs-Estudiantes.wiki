@@ -23,6 +23,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como jugador quiero elegir entre las dos maneras de jugar. 
 * Como jugador quiero ver las estadísticas para estar informado del avance del juego. 
 * COmo jugador quiero ver en graficamente el juego
+* Como usuraio quiero dale clic al botón juego individual y que abra el modo de aprobación individual. 
 
 ## Distribución de historias de usuario por criticalidad.
 
