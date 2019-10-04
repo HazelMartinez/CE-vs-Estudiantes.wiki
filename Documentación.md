@@ -70,11 +70,11 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ***
 
 ## Modelo de dominio
-
+![Modelo de dominio](https://github.com/HazelMartinez/CE-vs-Estudiantes/blob/master/ModeloDominio.png)
 
 ## Diagrama de clases
 
-
+![Diagrama de clases](https://github.com/HazelMartinez/CE-vs-Estudiantes/blob/master/DiagramaClases.png)
 
 ***
 # Implementación
@@ -86,8 +86,8 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ## Descripción detallada de los algoritmos desarrollados. 
 
 ## Problemas encontrados en forma de bugs de GitHub. 
-En esta sección se detalla cualquier problema que no se haya podido completar en el trabajo
+
 
 ## Lecciones aprendidas
-de manera que se describan los retos que se enfrentaron en el proyecto y las recomendaciones en caso de tener que volver a enfrentar estos retos. 
+ 
 
