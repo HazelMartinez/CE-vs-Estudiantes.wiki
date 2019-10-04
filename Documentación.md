@@ -22,8 +22,12 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como jugador quiero que los estudiantes lleguen a la zona de aprobación por la ruta más corta 
 * Como jugador quiero elegir entre las dos maneras de jugar. 
 * Como jugador quiero ver las estadísticas para estar informado del avance del juego. 
-* COmo jugador quiero ver en graficamente el juego
-* Como usuraio quiero dale clic al botón juego individual y que abra el modo de aprobación individual. 
+* Como usuario quiero dale clic al botón juego colectivo y que abra el modo de aprobación colectiva. 
+* Como usuario quiero dale clic al botón juego individual y que abra el modo de aprobación individual. 
+* Como usuario quiero arrastrar y colocar las torres
+* Como usuario quiero ver las caracteríticas de los perosnajes
+* Como usuario quiero 
+
 
 ## Distribución de historias de usuario por criticalidad.
 
