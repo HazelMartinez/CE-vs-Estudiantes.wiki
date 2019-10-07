@@ -70,7 +70,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 ***
 
 ## Modelo de dominio
-![Modelo de dominio](https://github.com/HazelMartinez/CE-vs-Estudiantes/blob/master/ModeloDominio.png)
+![Modelo de dominio](https://github.com/HazelMartinez/CE-vs-Estudiantes/blob/master/ModeloDeDominio.png)
 
 ## Diagrama de clases
 
