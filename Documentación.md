@@ -88,11 +88,34 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 *Ver soles: Como usuario quiero poder ver cuantos soles tengo disponibles para mantenerme informado.
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
-Iteracion 1
+### Iteracion 1
 
-Iteracion 2
+Matriz.
 
-Iteracion 3
+Realizacion de la ruta más corta.
+
+Colocar defensas.
+
+Realizacion de ataques.
+
+Recoger soles.
+
+Evolucion.
+
+30% Ataques.
+
+
+### Iteracion 2
+Generación de oleadas 
+Estadísticas
+Upgrades
+Extraer torres
+evaluar a los estudiantes(soles)
+Aumente el nivel del juego
+
+
+
+### Iteracion 3
 
 
 ## Minimal system span
