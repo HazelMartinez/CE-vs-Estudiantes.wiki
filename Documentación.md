@@ -106,17 +106,30 @@ Evolucion.
 
 
 ### Iteracion 2
-Generación de oleadas 
-Estadísticas
-Upgrades
-Extraer torres
-evaluar a los estudiantes(soles)
-Aumente el nivel del juego
+Generación de oleadas.
+
+Estadísticas.
+
+Upgrades.
+
+Extraer torres.
+
+evaluar a los estudiantes(soles).
+
+Aumente el nivel del juego.
 
 
 
 ### Iteracion 3
+Elegir entre las dos maneras de jugar.    
 
+Juego individual. 
+
+Juego colectivo.    
+
+Características de los personajes.
+
+Ver soles.
 
 ## Minimal system span
 
