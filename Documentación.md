@@ -30,15 +30,69 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 
 
 ## Distribución de historias de usuario por criticalidad.
-
-**Abigail**
-
+***
 
 
-**Hazel**
+## **Abigail**
+### Criticalidad alta
+***
 
+*Ruta mas corta : Como jugador quiero que los estudiantes lleguen a la zona de aprobación por la ruta más corta.  
+  
+*Evolucion : Como jugador quiero que haya evolución de estudiantes,para enfrentar mejor a las torres.    
+
+*30% Ataques: Como jugador quiero que al llegar un estudiante a la zona de aprobación gane el que lleve un 30% de los golpes.    
+ 
+### Criticalidad media
+***
+*Como jugador quiero que se generen oleadas de estudiantes para que así se pueda tener enemigo-defensa.   
+
+*Estadísticas : Como jugador quiero ver las estadísticas para estar informado del avance del juego.   
+
+
+### Criticalidad baja
+***
+*Como jugador quiero elegir entre las dos maneras de jugar.    
+*Juego individual: Como usuario quiero dale clic al botón juego individual y que abra el modo de aprobación individual.    
+*Juego colectivo: Como usuario quiero dale clic al botón juego colectivo y que abra el modo de aprobación colectiva.    
+
+## **Hazel**
+### Criticalidad alta
+***
+*Lista de Lista (matriz).
+  
+*Como jugador quiero colocar las distintas defensas seleccionadas en la matriz.
+ 
+*Como jugador quiero poder colocar defensas en la matriz
+
+*Colocar defensas : Como usuario quiero arrastrar y colocar las torres
+
+*Como jugador quiero ver los ataques por medio de signos de preguntas.
+ 
+*Recoger soles: Como usuario quiero poder recoger los soles para poder realizar mejoras.
+
+### Criticalidad media
+***
+*Upgrades: Como usuario quiero poder dar clic a las torres para realizar el upgrade.
+  
+*Extraer torres: Como usuario quiero extraer las torres colocadas y que se me devuelvan un 50% de su valor
+
+*Como jugador quiero que al curso evaluar a los estudiantes me de créditos (soles)
+
+*Como jugador quiero que aumente el nivel del juego para que se vuelva más interesante.
+
+### Criticalidad baja
+***
+*Ver características de los personajes: Como usuario quiero ver las características de los personajes 
+
+*Ver soles: Como usuario quiero poder ver cuantos soles tengo disponibles para mantenerme informado.
 
 ## Plan de iteraciones que agrupen cada bloque de historias de usuario de forma que se vea un desarrollo incremental
+Iteracion 1
+
+Iteracion 2
+
+Iteracion 3
 
 
 ## Minimal system span
@@ -63,6 +117,31 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 
 ## Asignación de tareas a cada miembro del equipo
 
+### Abigail
+
+*Juego individual: Como usuario quiero dale clic al botón juego individual y que abra el modo de aprobación individual.    
+*Juego colectivo: Como usuario quiero dale clic al botón juego colectivo y que abra el modo de aprobación colectiva.    
+*Estadísticas : Como jugador quiero ver las estadísticas para estar informado del avance del juego.   
+*Como jugador quiero elegir entre las dos maneras de jugar.   
+*Ruta mas corta : Como jugador quiero que los estudiantes lleguen a la zona de aprobación por la ruta más corta.   
+*Evolucion : Como jugador quiero que haya evolución de estudiantes,para enfrentar mejor a las torres.    
+*Como jugador quiero que se generen oleadas de estudiantes para que así se pueda tener enemigo-defensa.   
+*30% Ataques: Como jugador quiero que al llegar un estudiante a la zona de aprobación gane el que lleve un 30% de los golpes.    
+
+### Hazel
+
+*Lista de Lista (matriz).   
+*Upgrades: Como usuario quiero poder dar clic a las torres para realizar el upgrade.   
+*Ver soles: Como usuario quiero poder ver cuantos soles tengo disponibles para mantenerme informado.    
+*Recoger soles: Como usuario quiero poder recoger los soles para poder realizar mejoras.   
+*Extraer torres: Como usuario quiero extraer las torres colocadas y que se me devuelvan un 50% de su valor.   
+*Ver características de los personajes: Como usuario quiero ver las características de los personajes.   
+*Colocar defensas : Como usuario quiero arrastrar y colocar las torre.   
+*Como jugador quiero ver los ataques por medio de signos de preguntas.    
+*Como jugador quiero que al curso evaluar a los estudiantes me de créditos (soles).   
+*Como jugador quiero que aumente el nivel del juego para que se vuelva más interesante.   
+*Como jugador quiero colocar las distintas defensas seleccionadas en la matriz.    
+*Como jugador quiero poder colocar defensas en la matriz.    
 
 
 ***
