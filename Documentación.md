@@ -1,7 +1,7 @@
 ***
 # Breve descripción del problema
 ***
-EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el jugador coloca torres en lugares disponibles, el objetivo es defender los territorios o las posesiones de un jugador mediante la obstrucción de los atacantes enemigos. Las torres son las representaciones de los cursos y hay cuatro tipo de torres. Los estudiantes son representados por ogros, elfos oscuros, harpías, mercenarios. Cada estudiante tiene distintas características y aparecen por oleadas cada oleada evoluciona.  
+El objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el jugador coloca torres en lugares disponibles, el objetivo es defender los territorios o las posesiones de un jugador mediante la obstrucción de los atacantes enemigos. Las torres son las representaciones de los cursos y hay cuatro tipo de torres. Los estudiantes son representados por ogros, elfos oscuros, harpías, mercenarios. Cada estudiante tiene distintas características y aparecen por oleadas cada oleada evoluciona.  
 
 
 ***
@@ -10,7 +10,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 
 ## Lista de features e historias de usuario identificados de la especificación
 
-* Como jugador quiero tener una aplicación desktop para pode utilizar el juego.
+* Como jugador quiero tener una aplicación desktop para poder utilizar el juego.
 * Como jugador quiero poder colocar defensas en la matriz. 
 * Como jugador quiero colocar las distintas defensas seleccionadas en la matriz. 
 * Como jugador quiero que al llegar un estudiante a la zona de aprobación gane el que lleve un 30% de los golpes.
@@ -25,7 +25,7 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 * Como usuario quiero dale clic al botón juego colectivo y que abra el modo de aprobación colectiva. 
 * Como usuario quiero dale clic al botón juego individual y que abra el modo de aprobación individual. 
 * Como usuario quiero arrastrar y colocar las torres
-* Como usuario quiero ver las caracteríticas de los perosnajes
+* Como usuario quiero ver las características de los personajes
 * Como usuario quiero 
 
 
@@ -41,15 +41,15 @@ EL objetivo del proyecto es realizar un juego del tipo _tower defense_  donde el
 
 Matriz.
 
-Realizacion de la ruta más corta.
+Realización de la ruta más corta.
 
 Colocar defensas.
 
-Realizacion de ataques.
+Realización de ataques.
 
 Recoger soles.
 
-Evolucion.
+Evolución.
 
 30% Ataques.
 
@@ -96,7 +96,7 @@ Ver soles.
 * Realizar el algoritmo genético
 * Los estudiantes calculen con Pathfinding la ruta más corta. 
 * Elegir entre las dos formas de jugar
-* Visualización de estadisticas. 
+* Visualización de estadísticas. 
 * Evolucionador universal. 
 * Realización del GUI
 
@@ -146,16 +146,16 @@ Ver soles.
 
 ## Descripción de las estructuras datos desarrolladas. 
 
-Se utilizarón listas enlazadas para el manejo de las oleadas, ya que el número de zombies en estas oleadas crece dinamicamente. Además para la matriz que contenía los personajes, esto por que se necesitaba que un solo nodo guardara varios datos.
+Se utilizaron listas enlazadas para el manejo de las oleadas, ya que el número de zombies en estas oleadas crece dinamicamente. Además para la matriz que contenía los personajes, esto por que se necesitaba que un solo nodo guardara varios datos.
 
 
 ## Descripción detallada de los algoritmos desarrollados. 
 
-**ALgoritmo Genético**
+**Algoritmo Genético**
 
-Para el desarrollo del algoritmo genético se utilizarón los conceptos de cruce, mutación, inversión, ADN, gen.
+Para el desarrollo del algoritmo genético se utilizaron los conceptos de cruce, mutación, inversión, ADN, gen.
 * Gen:
-Cada atributo de los enemigos estaba representado por un  número entero, este se convertia a un bitset y se tomaba como un gen.
+Cada atributo de los enemigos estaba representado por un  número entero, este se convertía a un bitset y se tomaba como un gen.
 * ADN: 
 Al unir todos los genes en un string se obtenía el ADN del individuo.
 * Cruce: 
@@ -167,6 +167,17 @@ Se toma un 5% de la población y se le invierte un bit aleatorio.
 * Nueva Generación:
 Para obtener una nueva generación se descarta la mitad con menor fitness, la otra mitad se cruzan los enemigos adyacentes, se invierte el 5% y se muta el 10% de la oleada.
 
+Backtracking
+Es un algoritmo para encontrar encontrar el camino a una celda o a un conjunto de celdas. Si un camino tiene celdas marcadas como 1 y que lleguen a la meta esta será la solución. 
+
+Más
+   a) Marque la celda actual en la matriz de solución como 1. 
+   b) Avance en dirección horizontal y verifique recursivamente si esto 
+       mover lleva a una solución. 
+   c) Si el movimiento elegido en el paso anterior no conduce a una solución
+       luego baje y verifique si este movimiento lleva a una solución. 
+   d) Si ninguna de las soluciones anteriores funciona, desmarque esta celda como 0 
+       (RETROCESO) y devuelve falso.
 
 ## Lecciones aprendidas
 
