@@ -177,6 +177,6 @@ Se utilizan dos listas una abierta y otra cerrada, en la abierta se agregan los 
 ## Lecciones aprendidas
 
 Primero se debe investigar las formas más comunes de implementar la interfaz de usuario de la aplicación que se quiere utilizar, por ejemplo si es un juego se podrían utilizar librerías distintas que para hacer una aplicación con interfaz más sencilla.
-
+Comunicación al realizar cambios
  
 
