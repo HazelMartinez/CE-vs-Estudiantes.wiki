@@ -173,6 +173,7 @@ Es un algoritmo para encontrar encontrar el camino a una celda o a un conjunto d
 Pathfinding
 Este algoritmo encuentra la ruta optima para llegar a la meta, realiza un calculo para cada celda 
 Se utilizan dos listas una abierta y otra cerrada, en la abierta se agregan los nodos de alrededor del que esta en la lista cerrada, en la lista cerrada estan los nodos que han sido analizados.
+La selección de los nodos se realizar de acuerdo a un calculo "f" el cual es la suma de un calculo "h" y "g". H es el costo estimado para moverse desde el nodo actual hasta el meta. G es el calculo para moverse por el camino a seguir. 
 
 ## Lecciones aprendidas
 
