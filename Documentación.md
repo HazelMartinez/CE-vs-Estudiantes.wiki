@@ -170,14 +170,9 @@ Para obtener una nueva generación se descarta la mitad con menor fitness, la ot
 Backtracking
 Es un algoritmo para encontrar encontrar el camino a una celda o a un conjunto de celdas. Si un camino tiene celdas marcadas como 1 y que lleguen a la meta esta será la solución. 
 
-Más
-   a) Marque la celda actual en la matriz de solución como 1. 
-   b) Avance en dirección horizontal y verifique recursivamente si esto 
-       mover lleva a una solución. 
-   c) Si el movimiento elegido en el paso anterior no conduce a una solución
-       luego baje y verifique si este movimiento lleva a una solución. 
-   d) Si ninguna de las soluciones anteriores funciona, desmarque esta celda como 0 
-       (RETROCESO) y devuelve falso.
+Pathfinding
+Este algoritmo encuentra la ruta optima para llegar a la meta, realiza un calculo para cada celda 
+Se utilizan dos listas una abierta y otra cerrada, en la abierta se agregan los nodos de alrededor del que esta en la lista cerrada, en la lista cerrada estan los nodos que han sido analizados.
 
 ## Lecciones aprendidas
 
