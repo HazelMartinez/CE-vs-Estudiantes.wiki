@@ -146,12 +146,31 @@ Ver soles.
 
 ## Descripción de las estructuras datos desarrolladas. 
 
+Se utilizarón listas enlazadas para el manejo de las oleadas, ya que el número de zombies en estas oleadas crece dinamicamente. Además para la matriz que contenía los personajes, esto por que se necesitaba que un solo nodo guardara varios datos.
+
 
 ## Descripción detallada de los algoritmos desarrollados. 
 
-## Problemas encontrados en forma de bugs de GitHub. 
+ALgoritmo Genético
+
+Para el desarrollo del algoritmo genético se utilizarón los conceptos de cruce, mutación, inversión, ADN, gen.
+* Gen:
+Cada atributo de los enemigos estaba representado por un  número entero, este se convertia a un bitset y se tomaba como un gen.
+* ADN: 
+Al unir todos los genes en un string se obtenía el ADN del individuo.
+* Cruce: 
+Para realizar el cruce se tomaba la primera parte del ADN del primer individuo y se le agregaba la segunda parte del ADN del segundo individuo, de aquí se obtenía el ADN del nuevo individuo.
+* Mutación: 
+Se toma un 10% de la población y se le cambia un gen por un bloque 111.
+* Inversión: 
+Se toma un 5% de la población y se le invierte un bit aleatorio.
+* Nueva Generación:
+Para obtener una nueva generación se descarta la mitad con menor fitness, la otra mitad se cruzan los enemigos adyacentes, se invierte el 5% y se muta el 10% de la oleada.
 
 
 ## Lecciones aprendidas
+
+Primero se debe investigar las formas más comunes de implementar la interfaz de usuario de la aplicación que se quiere utilizar, por ejemplo si es un juego se podrían utilizar librerías distintas que para hacer una aplicación con interfaz más sencilla.
+
  
 
