@@ -151,7 +151,7 @@ Se utilizarón listas enlazadas para el manejo de las oleadas, ya que el número
 
 ## Descripción detallada de los algoritmos desarrollados. 
 
-ALgoritmo Genético
+**ALgoritmo Genético**
 
 Para el desarrollo del algoritmo genético se utilizarón los conceptos de cruce, mutación, inversión, ADN, gen.
 * Gen:
